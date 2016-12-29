@@ -1,4 +1,4 @@
-<a name="Overiew"></a>
+<a name="Overview"></a>
 ## 1. Overview  
 
 **bipso** is a dictionary for developers to query the UUIDs and Characteristic definitions defined by BIPSO. With BIPSO, firmware developers can organize Characteristics in an IPSO way to make their BLE devices/products IPSO-compatible.  
