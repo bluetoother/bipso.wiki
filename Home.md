@@ -45,8 +45,6 @@ bipso.parse('0xcc00', new Buffer([0x00, 0x01, 0x00]), function (err, result) {..
 ## 4. APIs  
 
 <a name="API_ou"></a>
-<br />
-********************************************
 ### .ou(oid)
 Get the BIPSO-defined Characteristic UUID by an Smart Object ID (oid).  
 
@@ -95,7 +93,7 @@ bipso.uo(0x6300);       // undefined
 bipso.uo(25344);        // undefined
 ```
 
-<a name="spec"></a>
+<a name="API_spec"></a>
 <br />
 ********************************************
 ### .spec(id)
@@ -155,7 +153,7 @@ bipso.spec('dIn');      // (2) from an oid
 // }
 ```
 
-<a name="frame"></a>
+<a name="API_frame"></a>
 <br />
 ********************************************
 ### .frame(uuid, charVal)
@@ -185,7 +183,7 @@ var genericUuid = '0xcc04',
 bipso.frame(genericUuid, genericSensorValue);    // <Buffer 81 00 00 00 00 00 03 70 70 6d 03 4d 51 37>
 ```
 
-<a name="parse"></a>
+<a name="API_parse"></a>
 <br />
 ********************************************
 ### .parse(uuid, buf, callback)
