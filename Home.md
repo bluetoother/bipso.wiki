@@ -3,7 +3,7 @@
 
 **bipso** is a dictionary for developers to query the UUIDs and Characteristic definitions defined by BIPSO. With BIPSO, firmware developers can organize Characteristics in an IPSO way to make their BLE devices/products IPSO-compatible.  
   
-Please see [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md) to learn more about why BIPSO and what it is doing.  
+Please see [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification) to learn more about why BIPSO and what it is doing.  
 
 <br />
 <a name="Installation"></a>
@@ -75,7 +75,7 @@ Get the oid by an BIPSO-defined Characteristic UUID.
 
 **Arguments:**  
 
-* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md).  
+* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification).  
 
 **Returns:**  
 
@@ -161,7 +161,7 @@ Generate the raw packet of a BIPSO-defined Characteristic Value.
 
 **Arguments:**  
 
-* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md).
+* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification).
 * `charVal`(_Object_): A BIPSO-defined Characteristic Value.
 
 **Returns:**  
@@ -191,7 +191,7 @@ Parse a raw buffer into a BIPSO-defined Characteristic Value.
 
 **Arguments:**  
 
-* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/blob/master/doc/spec.md).
+* `uuid`(_String_ | _Number_): Characteristic UUID defined in [BIPSO Specification](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification).
 * `buf`(_Buffer_): Raw buffer to be parsed.
 * `callback`(_Function_): `function (err, result) {...}`. Get called when the buffer is parsed.
 
