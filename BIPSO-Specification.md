@@ -31,7 +31,7 @@ BIPSO uses Characteristic UUIDs range from 0xcc00 to 0xcccc to do the mapping. B
 **Important**: 
 
 1. Add a mandatory **id** field to identify different Object Instances.
-2. With node.js, it is quite simple to use [.frame()](https://github.com/bluetoother/bipso#frame) and [.parse()](https://github.com/bluetoother/bipso#parse) to build and parse your BIPSO-defined Characteristic Value.
+2. With node.js, it is quite simple to use [.frame()](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification#API_frame) and [.parse()](https://github.com/bluetoother/bipso/wiki/BIPSO-Specification#API_parse) to build and parse your BIPSO-defined Characteristic Value.
 3. If you need a tool to manage your BLE network on node.js, [**ble-shepherd**](https://github.com/bluetoother/ble-shepherd) is a BLE network controller which has all the features you need in controlling your BLE network, and it also supports BIPSO Specification.
 
 <br />
